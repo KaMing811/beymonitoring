@@ -1,5 +1,23 @@
 {
   "items": {
+    "lc-15514320503036": {
+      "store": "孤注一扭",
+      "id": "lc-15514320503036",
+      "title": "訂貨碼:81606 <訂價$150> #行版(第二批1月初到貨)UX-22 滅絕魔神WW=BeybladeX 陀螺",
+      "sku": "81606",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81606-訂價-150-行版第二批1月初到貨ux-22-滅絕魔神ww-beybladex-陀螺"
+    },
+    "lc-15514311622908": {
+      "store": "孤注一扭",
+      "id": "lc-15514311622908",
+      "title": "訂貨碼:81605 <訂價$90> #(每人限6pcs)(行版)第二批1月初到貨(1pcs)BX-55 隨機陀螺 Vol.12=BeybladeX 陀螺",
+      "sku": "81605",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81605-訂價-90-每人限6pcs行版第二批1月初到貨1pcsbx-55-隨機陀螺-vol-12-beybladex-陀螺"
+    },
     "lc-15499905958140": {
       "store": "孤注一扭",
       "id": "lc-15499905958140",
@@ -1851,7 +1869,7 @@
       "title": "Takara Tomy 爆旋陀螺 BeybladeX x DMM 一番賞 Vol.2 A+B賞 限定陀螺及發射器",
       "sku": null,
       "price": "72.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺-beybladex-x-dmm-一番賞-vol-2-a-b賞-限定陀螺及發射器pre-order-副本"
     },
     "mr-15645567811797": {
@@ -1914,7 +1932,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X UX-03 魔導神杖 Wizard Rod 5-70DB",
       "sku": "4904810914495-PO2612",
       "price": "10.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-03-hk-dec-2026-preorder"
     },
     "mr-15594171760853": {
@@ -2039,7 +2057,7 @@
       "id": "mr-9054380720285",
       "title": "BEYBLADE X BX-53 All-in-One 豪華入門套裝",
       "sku": "MR-BX-53-OCT2026",
-      "price": "92.00",
+      "price": "91.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx53-all-in-one-set-preorder"
     },
@@ -2280,10 +2298,10 @@
     "mr-8901398003869": {
       "store": "Moonroad",
       "id": "mr-8901398003869",
-      "title": "Takara Tomy 爆旋陀螺X - BX-35 隨機陀螺 Vol.4 (隨機一款)【港版】7月貨",
+      "title": "Takara Tomy 爆旋陀螺X - BX-35 隨機陀螺 Vol.4 (隨機一款)【港版】12月貨",
       "sku": null,
-      "price": "13.00",
-      "available": false,
+      "price": "11.00",
+      "available": true,
       "url": "https://www.moonroadhk.com/products/pre-order-takara-tomy-爆旋陀螺x-bx-35-隨機陀螺-vol-4-隨機一款-港版"
     },
     "mr-8901397971101": {
@@ -2465,6 +2483,15 @@
       "price": "14.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-bx-00-bxg-04-青翼白虎-4-80p"
+    },
+    "mr-8897929904285": {
+      "store": "Moonroad",
+      "id": "mr-8897929904285",
+      "title": "【PRE-ORDER 】Takara Tomy 爆旋陀螺X - CX-07 天馬爆擊 ATr【港版】12月貨",
+      "sku": null,
+      "price": "17.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-cx-07-天馬爆擊-atr-日版-pre-order"
     },
     "mr-8897484816541": {
       "store": "Moonroad",
@@ -2781,6 +2808,60 @@
       "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺-x-ux-18-隨機陀螺-vol-8-隨機1款"
     },
+    "mr-15650955493589": {
+      "store": "Moonroad",
+      "id": "mr-15650955493589",
+      "title": "Takara Tomy 爆旋陀螺 BeybladeX x DMM 一番賞 Vol.2 A賞 限定陀螺",
+      "sku": null,
+      "price": "53.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺-beybladex-x-dmm-一番賞-vol-2-a賞-限定陀螺"
+    },
+    "mr-15650981707989": {
+      "store": "Moonroad",
+      "id": "mr-15650981707989",
+      "title": "Takara Tomy 爆旋陀螺 BeybladeX x DMM 一番賞 Vol.2 B賞 限定發射器",
+      "sku": null,
+      "price": "20.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺-beybladex-x-dmm-一番賞-vol-2-b賞-限定發射器"
+    },
+    "mr-15651241427157": {
+      "store": "Moonroad",
+      "id": "mr-15651241427157",
+      "title": "【12月尾預訂／港版】BEYBLADE X BX-55 隨機陀螺 Vol.12（每盒隨機 1 款）",
+      "sku": "BX-55-HK-PO2612L",
+      "price": "16.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-55-random-booster-vol-12-hk-dec-2026-preorder"
+    },
+    "mr-15651242049749": {
+      "store": "Moonroad",
+      "id": "mr-15651242049749",
+      "title": "【12月尾預訂／港版】BEYBLADE X UX-22 滅絕魔神 Vanish Lucifer WW 起始組",
+      "sku": "UX-22-HK-PO2612L",
+      "price": "21.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-ux-22-vanish-lucifer-ww-hk-dec-2026-preorder"
+    },
+    "mr-15651242311893": {
+      "store": "Moonroad",
+      "id": "mr-15651242311893",
+      "title": "【12月尾預訂／港版】BEYBLADE X CX-00 龍王閃擊 Bahamut Blitz BK1-50I 黑色金屬塗層（B4 Store 限定）",
+      "sku": "BXG-64-HK-PO2612L",
+      "price": "65.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-cx-00-bxg-64-bahamut-blitz-bk1-50i-black-hk-dec-2026-preorder"
+    },
+    "mr-15651242246357": {
+      "store": "Moonroad",
+      "id": "mr-15651242246357",
+      "title": "【12月尾預訂／港版繁中】BEYBLADE X 《必勝 XTRA 攻略 2026》香港繁體中文版",
+      "sku": "9789888505180-HK-PO2612L",
+      "price": "26.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-tactic-book-xtra-guide-2026-hk-dec-2026-preorder"
+    },
     "tru-1163319": {
       "store": "反斗城",
       "id": "tru-1163319",
@@ -2845,5 +2926,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-11-30 21:07:49"
+  "checked_at": "2026-12-01 10:36:15"
 }
