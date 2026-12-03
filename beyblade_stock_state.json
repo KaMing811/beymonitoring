@@ -1,5 +1,14 @@
 {
   "items": {
+    "lc-15519534350588": {
+      "store": "孤注一扭",
+      "id": "lc-15519534350588",
+      "title": "訂貨碼:81608 <訂價$198> #(免手續費)(行版)BEYBLADE X 爆旋陀螺X 必勝XTRA攻略(附錄限定 翔龍神劍 金屬塗層:紅&特製貼紙)繁體中文版=BeybladeX 陀螺 書籍",
+      "sku": "81608",
+      "price": "100.00",
+      "available": false,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81608-訂價-198-行版beyblade-x-爆旋陀螺x-必勝xtra攻略附錄限定-翔龍神劍-金屬塗層-紅-特製貼紙繁體中文版-beybladex-陀螺-書籍"
+    },
     "lc-15514320503036": {
       "store": "孤注一扭",
       "id": "lc-15514320503036",
@@ -2048,7 +2057,7 @@
       "id": "mr-9054380720285",
       "title": "BEYBLADE X BX-53 All-in-One 豪華入門套裝",
       "sku": "MR-BX-53-OCT2026",
-      "price": "91.00",
+      "price": "92.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx53-all-in-one-set-preorder"
     },
@@ -2769,7 +2778,7 @@
       "title": "戰鬥陀螺 BBX-BeybladeX Evangelion Deck Set",
       "sku": null,
       "price": "42.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/戰鬥陀螺-bbx-beybladex-evangelion-deck-set-pre-order"
     },
     "mr-8894235738269": {
@@ -2935,5 +2944,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-12-02 08:41:43"
+  "checked_at": "2026-12-03 11:13:07"
 }
