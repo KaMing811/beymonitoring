@@ -1896,7 +1896,7 @@
       "title": "Takara Tomy 爆旋陀螺X - Beyblade X DMM 一番賞 Vol.2 (最終賞 DMM限定陀螺)",
       "sku": null,
       "price": "89.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-beyblade-x-dmm-一番賞-vol-2-最終賞-dmm限定陀螺"
     },
     "mr-15594173661397": {
@@ -2962,5 +2962,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-12-04 23:44:49"
+  "checked_at": "2026-12-05 07:16:39"
 }
