@@ -1941,7 +1941,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X UX-03 魔導神杖 Wizard Rod 5-70DB",
       "sku": "4904810914495-PO2612",
       "price": "10.00",
-      "available": false,
+      "available": true,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-03-hk-dec-2026-preorder"
     },
     "mr-15594171760853": {
@@ -2004,7 +2004,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X BX-45 武士聖劍 SamuraiCalibur 6-70M",
       "sku": "4904810939580-PO2612",
       "price": "10.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx-45-hk-dec-2026-preorder"
     },
     "mr-15594170581205": {
@@ -2953,5 +2953,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-12-08 07:31:10"
+  "checked_at": "2026-12-08 20:12:56"
 }
