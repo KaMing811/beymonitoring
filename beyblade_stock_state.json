@@ -1,5 +1,68 @@
 {
   "items": {
+    "lc-15543247929596": {
+      "store": "孤注一扭",
+      "id": "lc-15543247929596",
+      "title": "訂貨碼:81670 <訂價$169> #(免手續費)UX-20(12月份)Starter Glory Valkyrie LF(再販)=BeybladeX 陀螺",
+      "sku": "81670",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81670-訂價-169-免手續費ux-2012月份starter-glory-valkyrie-lf再販-beybladex-陀螺"
+    },
+    "lc-15543217455356": {
+      "store": "孤注一扭",
+      "id": "lc-15543217455356",
+      "title": "訂貨碼:81668 <訂價$109> #(免手續費)BX-49(12月份)蒼龍突擊DranStrike 4-50FF(再販)=BeybladeX 陀螺",
+      "sku": "81668",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81668-訂價-109-免手續費bx-4912月份蒼龍突擊dranstrike-4-50ff再販-beybladex-陀螺"
+    },
+    "lc-15543199793404": {
+      "store": "孤注一扭",
+      "id": "lc-15543199793404",
+      "title": "訂貨碼:81667 <訂價$89> #(免手續費)BX-50(12月份)(隨機1pcs)隨機Booster Vol.11(再販)=BeybladeX 陀螺",
+      "sku": "81667",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81667-訂價-89-免手續費bx-5012月份隨機1pcs隨機booster-vol-11再販-beybladex-陀螺"
+    },
+    "lc-15543160307964": {
+      "store": "孤注一扭",
+      "id": "lc-15543160307964",
+      "title": "訂貨碼:81665 <訂價$109> #(免手續費)CX-01(12月份)Dran Brave S6-60V(再販)=BeybladeX 陀螺",
+      "sku": "81665",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81665-訂價-109-免手續費cx-0112月份dran-brave-s6-60v再販-beybladex-陀螺"
+    },
+    "lc-15543149166844": {
+      "store": "孤注一扭",
+      "id": "lc-15543149166844",
+      "title": "訂貨碼:81664 <訂價$109> #(免手續費)CX-02(12月份)Wizard Arc R4-55LO(再販)=BeybladeX 陀螺",
+      "sku": "81664",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81664-訂價-109-免手續費cx-0212月份wizard-arc-r4-55lo再販-beybladex-陀螺"
+    },
+    "lc-15543141761276": {
+      "store": "孤注一扭",
+      "id": "lc-15543141761276",
+      "title": "訂貨碼:81662 <訂價$80> #(免手續費)CX-17(12月份)(隨機1pcs)隨機Booster Vol.10(再販)=BeybladeX 陀螺",
+      "sku": "81662",
+      "price": "50.00",
+      "available": false,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81662-訂價-80-免手續費cx-1712月份隨機1pcs隨機booster-vol-10再販-beybladex-陀螺"
+    },
+    "lc-15543134683388": {
+      "store": "孤注一扭",
+      "id": "lc-15543134683388",
+      "title": "訂貨碼:81660 <訂價$99> #(免手續費)CX-19(12月份)隨機強化組 鱷魚戰紋 CrocTread(再販)=BeybladeX 陀螺",
+      "sku": "81660",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81660-訂價-99-免手續費cx-1912月份隨機強化組-鱷魚戰紋-croctread再販-beybladex-陀螺"
+    },
     "lc-15514320503036": {
       "store": "孤注一扭",
       "id": "lc-15514320503036",
@@ -2120,7 +2183,7 @@
       "id": "mr-8907897438365",
       "title": "Takara Tomy 爆旋陀螺 BeybladeX x DMM 一番賞 Vol.2 (原箱)",
       "sku": null,
-      "price": "496.00",
+      "price": "495.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺-beybladex-x-dmm-一番賞-vol-2-原箱pre-order"
     },
@@ -2863,5 +2926,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-12-09 20:30:39"
+  "checked_at": "2026-12-10 09:20:36"
 }
