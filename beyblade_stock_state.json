@@ -1,5 +1,14 @@
 {
   "items": {
+    "lc-15545290424572": {
+      "store": "孤注一扭",
+      "id": "lc-15545290424572",
+      "title": "訂貨碼:81694 <訂價$99> #(免手續費)BX-54(12月份)Booster Siegsperion 0-70LP(再販)=BeybladeX 陀螺",
+      "sku": "81694",
+      "price": "50.00",
+      "available": true,
+      "url": "https://lastchancetoy.com/products/訂貨碼-81693-訂價-99-免手續費ux-2012月份starter-glory-valkyrie-lf再販-beybladex-陀螺-副本"
+    },
     "lc-15543247929596": {
       "store": "孤注一扭",
       "id": "lc-15543247929596",
@@ -44,15 +53,6 @@
       "price": "50.00",
       "available": true,
       "url": "https://lastchancetoy.com/products/訂貨碼-81664-訂價-109-免手續費cx-0212月份wizard-arc-r4-55lo再販-beybladex-陀螺"
-    },
-    "lc-15543141761276": {
-      "store": "孤注一扭",
-      "id": "lc-15543141761276",
-      "title": "訂貨碼:81662 <訂價$80> #(免手續費)CX-17(12月份)(隨機1pcs)隨機Booster Vol.10(再販)=BeybladeX 陀螺",
-      "sku": "81662",
-      "price": "50.00",
-      "available": false,
-      "url": "https://lastchancetoy.com/products/訂貨碼-81662-訂價-80-免手續費cx-1712月份隨機1pcs隨機booster-vol-10再販-beybladex-陀螺"
     },
     "lc-15543134683388": {
       "store": "孤注一扭",
@@ -1587,9 +1587,9 @@
     "mg-15362077491441": {
       "store": "Mobile Garage",
       "id": "mg-15362077491441",
-      "title": "Takara Tomy Beyblade X BX-55 Random Booster Vol.12",
+      "title": "[Shipping included] Takara Tomy Beyblade X BX-55 Random Booster Vol.12 6pcs sealed bag",
       "sku": "PRE-ORDER-JAN-2027",
-      "price": "19.99",
+      "price": "150.00",
       "available": true,
       "url": "https://www.mobilegaragehk.com/products/takara-tomy-beyblade-x-bx-55-random-booster-vol-12"
     },
@@ -2067,7 +2067,7 @@
       "title": "Takara Tomy 爆旋陀螺X - CX-19 隨機強化陀螺 鱷魚戰紋 TQ 5-50GN",
       "sku": null,
       "price": "19.00",
-      "available": false,
+      "available": true,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-cx-19-隨機強化陀螺-鱷魚戰紋-tq-5-50gn"
     },
     "mr-9022139760797": {
@@ -2889,42 +2889,24 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/mini-brands-fill-the-fridge-series-1---assorted-10091950.html"
     },
-    "tru-10059198": {
+    "tru-791108158": {
       "store": "反斗城",
-      "id": "tru-10059198",
-      "title": "10059198",
-      "sku": "10059198",
+      "id": "tru-791108158",
+      "title": "791108158",
+      "sku": "791108158",
       "price": "",
       "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10078221": {
+    "tru-791108157": {
       "store": "反斗城",
-      "id": "tru-10078221",
-      "title": "10078221",
-      "sku": "10078221",
+      "id": "tru-791108157",
+      "title": "791108157",
+      "sku": "791108157",
       "price": "",
       "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
-    },
-    "tru-10045673": {
-      "store": "反斗城",
-      "id": "tru-10045673",
-      "title": "10045673",
-      "sku": "10045673",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
-    },
-    "tru-10077091": {
-      "store": "反斗城",
-      "id": "tru-10077091",
-      "title": "10077091",
-      "sku": "10077091",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-10 09:20:36"
+  "checked_at": "2026-12-11 03:12:55"
 }
