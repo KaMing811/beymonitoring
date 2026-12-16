@@ -1,21 +1,12 @@
 {
   "items": {
-    "lc-15558663045372": {
-      "store": "孤注一扭",
-      "id": "lc-15558663045372",
-      "title": "訂貨碼:81714 <訂價$80> #(OnlineStore限定預訂)(免手續費)(1月份)CX-17(隨機1pcs)隨機Booster Vol.10(再販)=BeybladeX 陀螺",
-      "sku": "81714",
-      "price": "50.00",
-      "available": false,
-      "url": "https://lastchancetoy.com/products/訂貨碼-81714-訂價-80-onlinestore限定預訂免手續費1月份cx-17隨機1pcs隨機booster-vol-10再販-beybladex-陀螺"
-    },
     "lc-15558582436092": {
       "store": "孤注一扭",
       "id": "lc-15558582436092",
       "title": "訂貨碼:81711 <訂價$75> #(OnlineStore限定預訂)(免手續費)(1月份)CX-18(隨機1pcs)隨機Booster Brachiow Whip Select(再販 )=BeybladeX 陀螺",
       "sku": "81711",
       "price": "50.00",
-      "available": true,
+      "available": false,
       "url": "https://lastchancetoy.com/products/訂貨碼-81711-訂價-75-免手續費1月份cx-18隨機1pcs隨機booster-brachiow-whip-select再販-beybladex-陀螺"
     },
     "lc-15558564217084": {
@@ -2012,7 +2003,7 @@
       "id": "mr-9054380720285",
       "title": "BEYBLADE X BX-53 All-in-One 豪華入門套裝",
       "sku": "MR-BX-53-OCT2026",
-      "price": "91.00",
+      "price": "92.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx53-all-in-one-set-preorder"
     },
@@ -2457,6 +2448,15 @@
       "available": true,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-cx-07-天馬爆擊-atr-日版-pre-order"
     },
+    "mr-8897928790173": {
+      "store": "Moonroad",
+      "id": "mr-8897928790173",
+      "title": "【PRE-ORDER 】Takara Tomy 爆旋陀螺X - UX-17 Starter 隕石青龍 3-70J【港版】",
+      "sku": null,
+      "price": "17.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-ux-17-starter-隕石青龍-3-70j-港版-pre-order"
+    },
     "mr-8897928265885": {
       "store": "Moonroad",
       "id": "mr-8897928265885",
@@ -2832,7 +2832,7 @@
       "title": "【12月尾預訂／港版繁中】BEYBLADE X 《必勝 XTRA 攻略 2026》香港繁體中文版",
       "sku": "9789888505180-HK-PO2612L",
       "price": "26.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-tactic-book-xtra-guide-2026-hk-dec-2026-preorder"
     },
     "tru-1163319": {
@@ -2871,11 +2871,20 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10149048": {
+    "tru-10122916": {
       "store": "反斗城",
-      "id": "tru-10149048",
-      "title": "10149048",
-      "sku": "10149048",
+      "id": "tru-10122916",
+      "title": "10122916",
+      "sku": "10122916",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10143966": {
+      "store": "反斗城",
+      "id": "tru-10143966",
+      "title": "10143966",
+      "sku": "10143966",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -2889,20 +2898,20 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10145610": {
-      "store": "反斗城",
-      "id": "tru-10145610",
-      "title": "10145610",
-      "sku": "10145610",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10026912": {
       "store": "反斗城",
       "id": "tru-10026912",
       "title": "10026912",
       "sku": "10026912",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10142789": {
+      "store": "反斗城",
+      "id": "tru-10142789",
+      "title": "10142789",
+      "sku": "10142789",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -2916,6 +2925,15 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
+    "tru-10144021": {
+      "store": "反斗城",
+      "id": "tru-10144021",
+      "title": "10144021",
+      "sku": "10144021",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
     "tru-10026915": {
       "store": "反斗城",
       "id": "tru-10026915",
@@ -2925,11 +2943,20 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10078295": {
+    "tru-10101946": {
       "store": "反斗城",
-      "id": "tru-10078295",
-      "title": "10078295",
-      "sku": "10078295",
+      "id": "tru-10101946",
+      "title": "10101946",
+      "sku": "10101946",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10016234": {
+      "store": "反斗城",
+      "id": "tru-10016234",
+      "title": "10016234",
+      "sku": "10016234",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -2952,6 +2979,78 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
+    "tru-10143674": {
+      "store": "反斗城",
+      "id": "tru-10143674",
+      "title": "10143674",
+      "sku": "10143674",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10145610": {
+      "store": "反斗城",
+      "id": "tru-10145610",
+      "title": "10145610",
+      "sku": "10145610",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10078295": {
+      "store": "反斗城",
+      "id": "tru-10078295",
+      "title": "10078295",
+      "sku": "10078295",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10116343": {
+      "store": "反斗城",
+      "id": "tru-10116343",
+      "title": "10116343",
+      "sku": "10116343",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10138012": {
+      "store": "反斗城",
+      "id": "tru-10138012",
+      "title": "10138012",
+      "sku": "10138012",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10131623": {
+      "store": "反斗城",
+      "id": "tru-10131623",
+      "title": "10131623",
+      "sku": "10131623",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10138010": {
+      "store": "反斗城",
+      "id": "tru-10138010",
+      "title": "10138010",
+      "sku": "10138010",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10033481": {
+      "store": "反斗城",
+      "id": "tru-10033481",
+      "title": "10033481",
+      "sku": "10033481",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
     "tru-10078300": {
       "store": "反斗城",
       "id": "tru-10078300",
@@ -2970,101 +3069,11 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10143966": {
+    "tru-10149048": {
       "store": "反斗城",
-      "id": "tru-10143966",
-      "title": "10143966",
-      "sku": "10143966",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10142789": {
-      "store": "反斗城",
-      "id": "tru-10142789",
-      "title": "10142789",
-      "sku": "10142789",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10144021": {
-      "store": "反斗城",
-      "id": "tru-10144021",
-      "title": "10144021",
-      "sku": "10144021",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10016234": {
-      "store": "反斗城",
-      "id": "tru-10016234",
-      "title": "10016234",
-      "sku": "10016234",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10116343": {
-      "store": "反斗城",
-      "id": "tru-10116343",
-      "title": "10116343",
-      "sku": "10116343",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10138010": {
-      "store": "反斗城",
-      "id": "tru-10138010",
-      "title": "10138010",
-      "sku": "10138010",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10143674": {
-      "store": "反斗城",
-      "id": "tru-10143674",
-      "title": "10143674",
-      "sku": "10143674",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10138012": {
-      "store": "反斗城",
-      "id": "tru-10138012",
-      "title": "10138012",
-      "sku": "10138012",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10101946": {
-      "store": "反斗城",
-      "id": "tru-10101946",
-      "title": "10101946",
-      "sku": "10101946",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10131623": {
-      "store": "反斗城",
-      "id": "tru-10131623",
-      "title": "10131623",
-      "sku": "10131623",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10033481": {
-      "store": "反斗城",
-      "id": "tru-10033481",
-      "title": "10033481",
-      "sku": "10033481",
+      "id": "tru-10149048",
+      "title": "10149048",
+      "sku": "10149048",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3074,15 +3083,6 @@
       "id": "tru-10166261",
       "title": "10166261",
       "sku": "10166261",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10122916": {
-      "store": "反斗城",
-      "id": "tru-10122916",
-      "title": "10122916",
-      "sku": "10122916",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3114,15 +3114,6 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10173909": {
-      "store": "反斗城",
-      "id": "tru-10173909",
-      "title": "10173909",
-      "sku": "10173909",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10173908": {
       "store": "反斗城",
       "id": "tru-10173908",
@@ -3131,7 +3122,16 @@
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10173909": {
+      "store": "反斗城",
+      "id": "tru-10173909",
+      "title": "10173909",
+      "sku": "10173909",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-15 04:52:32"
+  "checked_at": "2026-12-16 00:59:39"
 }
