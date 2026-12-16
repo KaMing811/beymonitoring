@@ -1,14 +1,5 @@
 {
   "items": {
-    "lc-15558582436092": {
-      "store": "孤注一扭",
-      "id": "lc-15558582436092",
-      "title": "訂貨碼:81711 <訂價$75> #(OnlineStore限定預訂)(免手續費)(1月份)CX-18(隨機1pcs)隨機Booster Brachiow Whip Select(再販 )=BeybladeX 陀螺",
-      "sku": "81711",
-      "price": "50.00",
-      "available": false,
-      "url": "https://lastchancetoy.com/products/訂貨碼-81711-訂價-75-免手續費1月份cx-18隨機1pcs隨機booster-brachiow-whip-select再販-beybladex-陀螺"
-    },
     "lc-15558564217084": {
       "store": "孤注一扭",
       "id": "lc-15558564217084",
@@ -17,15 +8,6 @@
       "price": "50.00",
       "available": true,
       "url": "https://lastchancetoy.com/products/訂貨碼-81710-訂價-75-免手續費1月份ux-18隨機1pcs隨機booster-vol-8再-takaratomy4904810097167m-販-beybladex-陀螺"
-    },
-    "lc-15557791088892": {
-      "store": "孤注一扭",
-      "id": "lc-15557791088892",
-      "title": "訂貨碼:81709 <訂價$219> #(免手續費)UX-15 SharkScale Deck Set(再販)=BeybladeX 陀螺",
-      "sku": "81709",
-      "price": "50.00",
-      "available": true,
-      "url": "https://lastchancetoy.com/products/訂貨碼-81709-訂價-219-免手續費ux-15-sharkscale-deck-set再販-beybladex-陀螺"
     },
     "lc-15514320503036": {
       "store": "孤注一扭",
@@ -2003,7 +1985,7 @@
       "id": "mr-9054380720285",
       "title": "BEYBLADE X BX-53 All-in-One 豪華入門套裝",
       "sku": "MR-BX-53-OCT2026",
-      "price": "92.00",
+      "price": "91.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx53-all-in-one-set-preorder"
     },
@@ -2835,6 +2817,114 @@
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-tactic-book-xtra-guide-2026-hk-dec-2026-preorder"
     },
+    "mr-15770773717205": {
+      "store": "Moonroad",
+      "id": "mr-15770773717205",
+      "title": "【1月預訂／港版】BEYBLADE X UX-18 隨機陀螺 Vol.8（隨機 1 款）",
+      "sku": "MR-BBX-HK-UX18-202701",
+      "price": "10.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-ux-18-hk-january-2027-preorder"
+    },
+    "mr-15770773815509": {
+      "store": "Moonroad",
+      "id": "mr-15770773815509",
+      "title": "【1月預訂／港版】BEYBLADE X UX-20 榮耀女武神 Glory Valkyrie LF 起始組",
+      "sku": "MR-BBX-HK-UX20-202701",
+      "price": "22.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-ux-20-hk-january-2027-preorder"
+    },
+    "mr-15770773881045": {
+      "store": "Moonroad",
+      "id": "mr-15770773881045",
+      "title": "【1月預訂／港版】BEYBLADE X BX-31 隨機陀螺 Vol.3（隨機 1 款）",
+      "sku": "MR-BBX-HK-BX31-202701",
+      "price": "10.00",
+      "available": false,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-31-hk-january-2027-preorder"
+    },
+    "mr-15770773913813": {
+      "store": "Moonroad",
+      "id": "mr-15770773913813",
+      "title": "【1月預訂／港版】BEYBLADE X BX-49 蒼龍突擊 Dran Strike 4-50FF 起始組",
+      "sku": "MR-BBX-HK-BX49-202701",
+      "price": "15.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-49-hk-january-2027-preorder"
+    },
+    "mr-15770773946581": {
+      "store": "Moonroad",
+      "id": "mr-15770773946581",
+      "title": "【1月預訂／港版】BEYBLADE X BX-50 隨機陀螺 Vol.11（隨機 1 款）",
+      "sku": "MR-BBX-HK-BX50-202701",
+      "price": "12.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-50-hk-january-2027-preorder"
+    },
+    "mr-15770773979349": {
+      "store": "Moonroad",
+      "id": "mr-15770773979349",
+      "title": "【1月預訂／港版】BEYBLADE X CX-01 翔龍勇者 Dran Brave S6-60V 起始組",
+      "sku": "MR-BBX-HK-CX01-202701",
+      "price": "15.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-cx-01-hk-january-2027-preorder"
+    },
+    "mr-15770774012117": {
+      "store": "Moonroad",
+      "id": "mr-15770774012117",
+      "title": "【1月預訂／港版】BEYBLADE X CX-02 巫師弧光 Wizard Arc R4-55LO 起始組",
+      "sku": "MR-BBX-HK-CX02-202701",
+      "price": "15.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-cx-02-hk-january-2027-preorder"
+    },
+    "mr-15770774044885": {
+      "store": "Moonroad",
+      "id": "mr-15770774044885",
+      "title": "【1月預訂／港版】BEYBLADE X CX-05 隨機陀螺 Vol.6（隨機 1 款）",
+      "sku": "MR-BBX-HK-CX05-202701",
+      "price": "10.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-cx-05-hk-january-2027-preorder"
+    },
+    "mr-15770774110421": {
+      "store": "Moonroad",
+      "id": "mr-15770774110421",
+      "title": "【1月預訂／港版】BEYBLADE X CX-17 隨機陀螺 Vol.10（隨機 1 款）",
+      "sku": "MR-BBX-HK-CX17-202701",
+      "price": "11.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-cx-17-hk-january-2027-preorder"
+    },
+    "mr-15770774175957": {
+      "store": "Moonroad",
+      "id": "mr-15770774175957",
+      "title": "【1月預訂／港版】BEYBLADE X UX-15 烈鯊鱗甲 Shark Scale 三陀螺套裝",
+      "sku": "MR-BBX-HK-UX15-202701",
+      "price": "29.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-ux-15-hk-january-2027-preorder"
+    },
+    "mr-15770774208725": {
+      "store": "Moonroad",
+      "id": "mr-15770774208725",
+      "title": "【1月預訂／港版】BEYBLADE X BX-54 凱旋超神 Siege Superion 0-70LP",
+      "sku": "MR-BBX-HK-BX54-202701",
+      "price": "13.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-54-hk-january-2027-preorder"
+    },
+    "mr-15770774241493": {
+      "store": "Moonroad",
+      "id": "mr-15770774241493",
+      "title": "【1月預訂／港版】BEYBLADE X BX-51 拉繩發射器（黑×綠）",
+      "sku": "MR-BBX-HK-BX51-202701",
+      "price": "8.00",
+      "available": true,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-51-hk-january-2027-preorder"
+    },
     "tru-1163319": {
       "store": "反斗城",
       "id": "tru-1163319",
@@ -2867,6 +2957,24 @@
       "id": "tru-10149047",
       "title": "10149047",
       "sku": "10149047",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10078300": {
+      "store": "反斗城",
+      "id": "tru-10078300",
+      "title": "10078300",
+      "sku": "10078300",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10122917": {
+      "store": "反斗城",
+      "id": "tru-10122917",
+      "title": "10122917",
+      "sku": "10122917",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3051,24 +3159,6 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10078300": {
-      "store": "反斗城",
-      "id": "tru-10078300",
-      "title": "10078300",
-      "sku": "10078300",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10122917": {
-      "store": "反斗城",
-      "id": "tru-10122917",
-      "title": "10122917",
-      "sku": "10122917",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10149048": {
       "store": "反斗城",
       "id": "tru-10149048",
@@ -3133,5 +3223,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-16 00:59:39"
+  "checked_at": "2026-12-16 12:17:10"
 }
