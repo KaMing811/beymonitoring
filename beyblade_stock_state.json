@@ -366,7 +366,7 @@
       "title": "日版 Beyblade X UX-00  騎士圓甲 3-85BS (金屬海軍藍色)",
       "sku": "sp260050",
       "price": "250.00",
-      "available": true,
+      "available": false,
       "url": "https://hobbypocket.com/products/日版-beyblade-x-ux-00-騎士圓甲-3-85bs-金屬海軍藍色"
     },
     "hp-10369612480644": {
@@ -2831,7 +2831,7 @@
       "id": "mr-15770773815509",
       "title": "【1月預訂／港版】BEYBLADE X UX-20 榮耀女武神 Glory Valkyrie LF 起始組",
       "sku": "MR-BBX-HK-UX20-202701",
-      "price": "23.00",
+      "price": "22.00",
       "available": true,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-20-hk-january-2027-preorder"
     },
@@ -2886,7 +2886,7 @@
       "title": "【1月預訂／港版】BEYBLADE X CX-05 隨機陀螺 Vol.6（隨機 1 款）",
       "sku": "MR-BBX-HK-CX05-202701",
       "price": "10.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-05-hk-january-2027-preorder"
     },
     "mr-15770774110421": {
@@ -2952,20 +2952,20 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/mini-brands-fill-the-fridge-series-1---assorted-10091950.html"
     },
-    "tru-10149047": {
-      "store": "反斗城",
-      "id": "tru-10149047",
-      "title": "10149047",
-      "sku": "10149047",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10122917": {
       "store": "反斗城",
       "id": "tru-10122917",
       "title": "10122917",
       "sku": "10122917",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10143966": {
+      "store": "反斗城",
+      "id": "tru-10143966",
+      "title": "10143966",
+      "sku": "10143966",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3141,20 +3141,29 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
+    "tru-10103902": {
+      "store": "反斗城",
+      "id": "tru-10103902",
+      "title": "10103902",
+      "sku": "10103902",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10149047": {
+      "store": "反斗城",
+      "id": "tru-10149047",
+      "title": "10149047",
+      "sku": "10149047",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
     "tru-10149048": {
       "store": "反斗城",
       "id": "tru-10149048",
       "title": "10149048",
       "sku": "10149048",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10143966": {
-      "store": "反斗城",
-      "id": "tru-10143966",
-      "title": "10143966",
-      "sku": "10143966",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3182,15 +3191,6 @@
       "id": "tru-10166261",
       "title": "10166261",
       "sku": "10166261",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
-    "tru-10103902": {
-      "store": "反斗城",
-      "id": "tru-10103902",
-      "title": "10103902",
-      "sku": "10103902",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3232,5 +3232,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-17 02:09:41"
+  "checked_at": "2026-12-17 09:32:33"
 }
