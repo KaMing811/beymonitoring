@@ -1905,7 +1905,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X UX-04 Battle Entry Set U 對戰入門套裝",
       "sku": "4904810914501-PO2612",
       "price": "42.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-04-hk-dec-2026-preorder"
     },
     "mr-15594171367637": {
@@ -1914,7 +1914,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X CX-14 騎士要塞 KnightFortress GV8-70UN 起始組",
       "sku": "4904810097266-PO2612",
       "price": "13.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-14-hk-dec-2026-preorder"
     },
     "mr-15594171269333": {
@@ -1923,7 +1923,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X CX-13 巴哈姆特閃擊 BahamutBlitz BK1-50I 起始組",
       "sku": "4904810097259-PO2612",
       "price": "13.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-13-hk-dec-2026-preorder"
     },
     "mr-15594170876117": {
@@ -1932,7 +1932,7 @@
       "title": "【12月中預訂／港版】BEYBLADE X CX-09 天陽光噬 SolEclipse D5-70TK 起始組",
       "sku": "4904810995678-PO2612",
       "price": "14.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-09-hk-dec-2026-preorder"
     },
     "mr-15594170745045": {
@@ -1994,7 +1994,7 @@
       "id": "mr-9054380720285",
       "title": "BEYBLADE X BX-53 All-in-One 豪華入門套裝",
       "sku": "MR-BX-53-OCT2026",
-      "price": "92.00",
+      "price": "91.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx53-all-in-one-set-preorder"
     },
@@ -2157,7 +2157,7 @@
       "title": "Takara Tomy 爆旋陀螺X - UX-01 蒼龍爆刃 1-60A 套裝 (附發射器)【12月預訂／港版】",
       "sku": "4904810914471",
       "price": "15.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-ux-01-蒼龍爆刃-1-60a-套裝-附發射器-12月預訂-港版"
     },
     "mr-8904865251485": {
@@ -2454,7 +2454,7 @@
       "title": "【PRE-ORDER 】Takara Tomy 爆旋陀螺X - UX-11 衝擊龍神 9-60LR (附發射器)12月貨【港版】",
       "sku": null,
       "price": "17.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-ux-11-衝擊龍神-9-60lr-附發射器-日版-pre-order"
     },
     "mr-8897484816541": {
@@ -2961,15 +2961,6 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10143966": {
-      "store": "反斗城",
-      "id": "tru-10143966",
-      "title": "10143966",
-      "sku": "10143966",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10144021": {
       "store": "反斗城",
       "id": "tru-10144021",
@@ -3159,6 +3150,15 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
+    "tru-10143966": {
+      "store": "反斗城",
+      "id": "tru-10143966",
+      "title": "10143966",
+      "sku": "10143966",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
     "tru-10078300": {
       "store": "反斗城",
       "id": "tru-10078300",
@@ -3232,5 +3232,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-18 07:58:25"
+  "checked_at": "2026-12-18 14:54:32"
 }
