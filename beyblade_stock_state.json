@@ -2895,7 +2895,7 @@
       "title": "【1月預訂／港版】BEYBLADE X CX-05 隨機陀螺 Vol.6（隨機 1 款）",
       "sku": "MR-BBX-HK-CX05-202701",
       "price": "10.00",
-      "available": false,
+      "available": true,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-05-hk-january-2027-preorder"
     },
     "mr-15770774110421": {
@@ -2951,15 +2951,6 @@
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/mini-brands-fill-the-fridge-series-1---assorted-10091950.html"
-    },
-    "tru-10143966": {
-      "store": "反斗城",
-      "id": "tru-10143966",
-      "title": "10143966",
-      "sku": "10143966",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
     "tru-10122916": {
       "store": "反斗城",
@@ -3141,6 +3132,15 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
+    "tru-10143966": {
+      "store": "反斗城",
+      "id": "tru-10143966",
+      "title": "10143966",
+      "sku": "10143966",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
     "tru-10149047": {
       "store": "反斗城",
       "id": "tru-10149047",
@@ -3232,5 +3232,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-19 10:35:39"
+  "checked_at": "2026-12-19 15:46:22"
 }
