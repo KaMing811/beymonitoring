@@ -1941,7 +1941,7 @@
       "title": "1月預訂| BEYBLADE X CX-20 改造套裝C",
       "sku": null,
       "price": "55.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-20-改造套裝c"
     },
     "mr-15453105651925": {
@@ -3214,5 +3214,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-22 03:45:32"
+  "checked_at": "2026-12-22 11:16:37"
 }
