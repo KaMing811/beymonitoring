@@ -1976,7 +1976,7 @@
       "id": "mr-9054380720285",
       "title": "BEYBLADE X BX-53 All-in-One 豪華入門套裝",
       "sku": "MR-BX-53-OCT2026",
-      "price": "92.00",
+      "price": "91.00",
       "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx53-all-in-one-set-preorder"
     },
@@ -2626,7 +2626,7 @@
       "sku": "4904810913139",
       "price": "17.00",
       "available": true,
-      "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-bx-22-蒼龍神劍-3-60f-12月預訂"
+      "url": "https://www.moonroadhk.com/products/takara-tomy-爆旋陀螺x-bx-22-蒼龍神劍-3-60f-12月預訂-港版"
     },
     "mr-8897475936413": {
       "store": "Moonroad",
@@ -2775,19 +2775,19 @@
     "mr-15651241427157": {
       "store": "Moonroad",
       "id": "mr-15651241427157",
-      "title": "【12月尾預訂／港版】BEYBLADE X BX-55 隨機陀螺 Vol.12（每盒隨機 1 款）",
+      "title": "BEYBLADE X BX-55 隨機陀螺 Vol.12（每盒隨機 1 款）",
       "sku": "BX-55-HK-PO2612L",
       "price": "16.00",
-      "available": true,
-      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-55-random-booster-vol-12-hk-dec-2026-preorder"
+      "available": false,
+      "url": "https://www.moonroadhk.com/products/beyblade-x-bx-55-random-booster-vol-12-hk-dec-2026"
     },
     "mr-15651242049749": {
       "store": "Moonroad",
       "id": "mr-15651242049749",
-      "title": "【12月尾預訂／港版】BEYBLADE X UX-22 滅絕魔神 Vanish Lucifer WW 起始組",
+      "title": "BEYBLADE X UX-22 滅絕魔神 Vanish Lucifer WW 起始組",
       "sku": "UX-22-HK-PO2612L",
       "price": "21.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-22-vanish-lucifer-ww-hk-dec-2026-preorder"
     },
     "mr-15651242246357": {
@@ -3214,5 +3214,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-23 00:18:10"
+  "checked_at": "2026-12-23 07:00:22"
 }
