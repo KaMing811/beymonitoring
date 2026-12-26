@@ -2979,15 +2979,6 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/mini-brands-fill-the-fridge-series-1---assorted-10091950.html"
     },
-    "tru-10144021": {
-      "store": "反斗城",
-      "id": "tru-10144021",
-      "title": "10144021",
-      "sku": "10144021",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10154231": {
       "store": "反斗城",
       "id": "tru-10154231",
@@ -3078,15 +3069,6 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
-    "tru-10154226": {
-      "store": "反斗城",
-      "id": "tru-10154226",
-      "title": "10154226",
-      "sku": "10154226",
-      "price": "",
-      "available": true,
-      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
-    },
     "tru-10116343": {
       "store": "反斗城",
       "id": "tru-10116343",
@@ -3168,11 +3150,29 @@
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     },
+    "tru-10144021": {
+      "store": "反斗城",
+      "id": "tru-10144021",
+      "title": "10144021",
+      "sku": "10144021",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
     "tru-10122916": {
       "store": "反斗城",
       "id": "tru-10122916",
       "title": "10122916",
       "sku": "10122916",
+      "price": "",
+      "available": true,
+      "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
+    },
+    "tru-10154226": {
+      "store": "反斗城",
+      "id": "tru-10154226",
+      "title": "10154226",
+      "sku": "10154226",
       "price": "",
       "available": true,
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
@@ -3241,5 +3241,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-26 02:51:35"
+  "checked_at": "2026-12-26 09:39:56"
 }
