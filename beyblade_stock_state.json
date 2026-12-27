@@ -2913,7 +2913,7 @@
       "title": "【1月預訂／港版】BEYBLADE X CX-05 隨機陀螺 Vol.6（隨機 1 款）",
       "sku": "MR-BBX-HK-CX05-202701",
       "price": "10.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-05-hk-january-2027-preorder"
     },
     "mr-15770774110421": {
@@ -2922,7 +2922,7 @@
       "title": "【1月預訂／港版】BEYBLADE X CX-17 隨機陀螺 Vol.10（隨機 1 款）",
       "sku": "MR-BBX-HK-CX17-202701",
       "price": "11.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-cx-17-hk-january-2027-preorder"
     },
     "mr-15770774175957": {
@@ -2931,7 +2931,7 @@
       "title": "【1月預訂／港版】BEYBLADE X UX-15 烈鯊鱗甲 Shark Scale 三陀螺套裝",
       "sku": "MR-BBX-HK-UX15-202701",
       "price": "29.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-15-hk-january-2027-preorder"
     },
     "mr-15770774208725": {
@@ -2940,7 +2940,7 @@
       "title": "【1月預訂／港版】BEYBLADE X BX-54 凱旋超神 Siege Superion 0-70LP",
       "sku": "MR-BBX-HK-BX54-202701",
       "price": "13.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx-54-hk-january-2027-preorder"
     },
     "mr-15770774241493": {
@@ -3241,5 +3241,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/beyblade/"
     }
   },
-  "checked_at": "2026-12-27 06:58:38"
+  "checked_at": "2026-12-27 14:25:46"
 }
