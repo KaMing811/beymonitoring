@@ -2805,7 +2805,7 @@
       "title": "【1月預訂／港版】BEYBLADE X UX-18 隨機陀螺 Vol.8（隨機 1 款）",
       "sku": "MR-BBX-HK-UX18-202701",
       "price": "10.00",
-      "available": true,
+      "available": false,
       "url": "https://www.moonroadhk.com/products/beyblade-x-ux-18-hk-january-2027-preorder"
     },
     "mr-15770773815509": {
@@ -2971,5 +2971,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-12-28 05:51:42"
+  "checked_at": "2026-12-28 16:09:24"
 }
