@@ -2778,7 +2778,7 @@
       "title": "BEYBLADE X BX-55 隨機陀螺 Vol.12（每盒隨機 1 款）",
       "sku": "BX-55-HK-PO2612L",
       "price": "16.00",
-      "available": false,
+      "available": true,
       "url": "https://www.moonroadhk.com/products/beyblade-x-bx-55-random-booster-vol-12-hk-dec-2026"
     },
     "mr-15651242049749": {
@@ -2971,5 +2971,5 @@
       "url": "https://www.toysrus.com.hk/zh-hk/search/?q=Beyblade+X"
     }
   },
-  "checked_at": "2026-12-29 00:54:30"
+  "checked_at": "2026-12-29 08:00:38"
 }
